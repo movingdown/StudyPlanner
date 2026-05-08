@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "Main",
+      "projectName": "StudyPlanner_d5b1dfa0"
+    },
+    {
+      "type": "java",
+      "name": "Run Study Planner",
+      "request": "launch",
+      "mainClass": "Main",
+      "projectName": "StudyPlanner",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
